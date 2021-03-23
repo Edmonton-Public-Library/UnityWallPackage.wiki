@@ -1,4 +1,4 @@
-  * [Home](https://github.com/EPLibrary/UnityWallPackage/wiki/Unity-Wall-Package)
+  * [Home](https://github.com/EPLibrary/UnityWallPackage/wiki)
   * [Student Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide)
   * [User Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/User-Guide)
     * [Wall Specs](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications)
