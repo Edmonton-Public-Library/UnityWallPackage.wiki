@@ -1,4 +1,3 @@
-# Unity Wall Package
 A Unity package for developing applications on the digital touch wall at the Stanley Milner Library.
 
 [Installation Instructions](https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Installation.MD)
