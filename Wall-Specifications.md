@@ -1,9 +1,24 @@
 ## The Zones
 
-[Wall Specs](https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/WallSpecs.MD)
-
-There are actually two digital walls that can run exhibits at the Library. Zone A is the 
-Zone B is 
+> The Wall consists of two sides, referred to as Zone A and Zone B. 
+>
+>
+> **Zone A** is the larger side, and faces out toward the first floor customer service desk. It hosts our largest digital interactive applications, such as the Virtual Reef and Dino Zoo. 
+>
+> - This part of the wall is almost 20 feet tall and 40 feet wide.
+> - It has 18 MultiTaction screens along the bottom. Each screen has infinite touch points, meaning that it doesn't matter how many people are touching it - or with how many hands - the screen can register all of them.
+> - The top portion is made up of 260 LED screens.
+> - It is controlled by 8 computers.
+>
+> ![alt text](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/zonea.png?raw=true)
+>
+> **Zone B** is the smaller, back-facing side, and hosts a wider variety of applications.
+>
+> - It's a little smaller than Zone A - 15 feet tall and 15 feet wide.
+> - It has 7 MultiTaction screens along the bottom.
+> - It is controlled by 4 computers.
+>
+> ![alt text](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/zoneb.png?raw=true)
 
 ## The Screens
 
