@@ -1,6 +1,6 @@
 ## The Zones
 <details>
-  <summary></summary>
+  <summary>Click to expand.</summary><br />
 
 > The Wall consists of two sides, referred to as Zone A and Zone B. 
 >
@@ -23,13 +23,22 @@
 > ![alt text](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/zoneb.png?raw=true)
 </details>
 
-## The Screens
+## Screen Resolution
+<details>
+  <summary>Click to expand.</summary><br />
 
-The wall is made up of large Planar Screens
+> ## Zone A
+> The top LED portion 
+</details>
 
-## Multiple Virtual Machines
-The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cross-section of the full scene. Any physics objects or animations that pass between the different viewports must be networked.
-Each VM spans 3 MultiTactions, or 1 Planar screen. 
-Zone B is made up of 4 Virtual Machines:
+### Multiple Virtual Machines
+<details>
+  <summary>Click to expand.</summary><br />
 
-![alt text](https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/VirtualMachines.PNG?raw=true)
+
+> The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cross-section of the full scene. Any physics objects or animations that pass between the different viewports must be networked.
+> Each VM spans 3 MultiTactions, or 1 Planar screen. 
+> Zone B is made up of 4 Virtual Machines:
+>
+> ![alt text](https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/VirtualMachines.PNG?raw=true)
+> </details>
