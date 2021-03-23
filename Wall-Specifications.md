@@ -1,4 +1,6 @@
 ## The Zones
+<details>
+  <summary></summary>
 
 > The Wall consists of two sides, referred to as Zone A and Zone B. 
 >
@@ -19,6 +21,7 @@
 > - It is controlled by 4 computers.
 >
 > ![alt text](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/zoneb.png?raw=true)
+</details>
 
 ## The Screens
 
