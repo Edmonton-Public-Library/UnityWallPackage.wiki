@@ -2,7 +2,7 @@
   * [Student Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide)
   * [User Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/User-Guide)
     * [Wall Specs](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications)
-    * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera)
+    * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports)
     * [Networking](https://github.com/EPLibrary/UnityWallPackage/wiki/Networking)
     * [Audio](https://github.com/EPLibrary/UnityWallPackage/wiki/Audio)
     * [Build Settings](https://github.com/EPLibrary/UnityWallPackage/wiki/Build-Settings)
