@@ -1,5 +1,6 @@
   * [Home](https://github.com/EPLibrary/UnityWallPackage/wiki)
   * [Student Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide)
+    * [Installation](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide#installation-instructions)
   * [User Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/User-Guide)
     * [Wall Specs](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications)
     * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports)
