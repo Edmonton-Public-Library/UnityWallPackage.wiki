@@ -5,5 +5,5 @@
     * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera)
     * [Networking](https://github.com/EPLibrary/UnityWallPackage/wiki/Networking)
     * [Audio](https://github.com/EPLibrary/UnityWallPackage/wiki/Audio)
-    * [Build Settings](https://github.com/EPLibrary/UnityWallPackage/wiki/Build Settings)
+    * [Build Settings](https://github.com/EPLibrary/UnityWallPackage/wiki/Build-Settings)
     * [Testing](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing)
