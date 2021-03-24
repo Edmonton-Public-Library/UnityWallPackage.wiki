@@ -83,11 +83,8 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
 ## Multiple Virtual Machines
 
 
-> The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cross-section of the full scene. Any physics objects or animations that pass between the different viewports must be networked.
-> Each VM spans 3 MultiTactions, or 1 Planar screen. 
-> Zone B is made up of 4 Virtual Machines:
->
-> ![alt text](https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/VirtualMachines.PNG?raw=true)
+The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cross-section of the full scene. Any physics objects or animations that pass between the different viewports must be networked. Each VM spans 3 MultiTactions, or 1 Planar screen. 
+
 
 <table width="50%">
   <tr>
@@ -99,7 +96,7 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
     <td>It is controlled by 4 virtual machines.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachines.PNG?raw=true" alt="VirtualMachinesA"></td>
-    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachines.PNG?raw=true" alt="VirtualMachinesB"></td>
+    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesA.PNG?raw=true" alt="VirtualMachinesA"></td>
+    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesB.PNG?raw=true" alt="VirtualMachinesB"></td>
   </tr>
 </table>
