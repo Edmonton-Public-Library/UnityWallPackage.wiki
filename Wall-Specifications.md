@@ -87,7 +87,7 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
 ## Multiple Virtual Machines
 
 
-The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cross-section of the full scene. Any physics objects or animations that pass between the different viewports must be networked. Each VM spans 3 MultiTactions, or 1 Planar screen. 
+The wall consists of several separate computers that make up the full scene, so there is actually a different instances of the game running on each machine. Each of these instances will display a viewport that is a cropped section of the full scene. Any physics objects or animations that pass between the different viewports must be networked. Each VM spans 3 MultiTactions, or 1 Planar screen. 
 
 
 <table width="50%">
