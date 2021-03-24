@@ -100,7 +100,7 @@ The wall consists of several separate computers that make up the full scene, so 
     <td>It is controlled by 4 virtual machines.</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesA.PNG?raw=true" alt="VirtualMachinesA"></td>
-    <td><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesB.PNG?raw=true" alt="VirtualMachinesB"></td>
+    <td align="center"><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesA.PNG?raw=true" alt="VirtualMachinesA"  height=150></td>
+    <td align="center"><img src="https://github.com/eplibrary/UnityWallPackage/blob/main/Documentation/Images/VirtualMachinesB.PNG?raw=true" alt="VirtualMachinesB"  height=150></td>
   </tr>
 </table>
