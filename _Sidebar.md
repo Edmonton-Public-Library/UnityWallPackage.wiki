@@ -13,3 +13,4 @@
     * [Audio](https://github.com/EPLibrary/UnityWallPackage/wiki/Audio)
     * [Build Settings](https://github.com/EPLibrary/UnityWallPackage/wiki/Build-Settings)
     * [Testing](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing)
+    * [Command Line Arguments](https://github.com/EPLibrary/UnityWallPackage/wiki/CommandLineArguments)
