@@ -13,14 +13,12 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
     <td>
 
 * Zone A is the larger side, and faces out toward the first floor customer service desk. It hosts our largest digital interactive applications, such as the Virtual Reef and Dino Zoo.
-* This part of the wall is almost 20 feet tall and 40 feet wide.
 * It has two large cinematic screens on top called the Planar screens. The Planar portion is made up of 260 LED screens.
 
 </td>    
     <td>
 
-* Zone B is the smaller, back-facing side, and hosts a wide variety of applications.
-* It's a little smaller than Zone A - 15 feet tall and 15 feet wide.
+* Zone B is the smaller, back-facing side, and hosts a wide variety of applications. It's a little smaller.
 * It has 7 MultiTaction screens along the bottom, and 1 large Planar screen on top.
 
     </td>
@@ -39,27 +37,31 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
     <th>Resolution</th>
     <th>Pixel Density</th>
     <th>Dot Pitch</th>
+    <th>Physical Size</th>
     <th>Image</th>
   </tr>
   <tr>
     <td>Zone A - Left Planar</td>
-    <td>6400 x 2340</td>
+    <td>3200 x 2340</td>
     <td>14.11 PPI</td>
     <td>1.8 mm</td>
+    <td>6048 x 4423 mm</td>
     <td align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/ZoneALeftPlanar.PNG?raw=true" alt="ZoneALeftPlanar"></td>
   </tr>
   <tr>
     <td>Zone A - Right Planar</td>
-    <td>6400 x 2340</td>
+    <td>3200 x 2340</td>
     <td>14.11 PPI</td>
     <td>1.8 mm</td>
+    <td>6048 x 4423 mm</td>
     <td align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/ZoneARightPlanar.PNG?raw=true" alt="ZoneARightPlanar"></td>
   </tr>
   <tr>
     <td>Zone B Planar</td>
-    <td>3840 x 2160</td>
+    <td>2560 x 1440</td>
     <td>14.11 PPI</td>
     <td>1.8 mm</td>
+    <td>4838 x 2722 mm</td>
     <td align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/ZoneBPlanar.PNG?raw=true" alt="ZoneBPlanar"></td>
   </tr>
   <tr>
@@ -67,6 +69,7 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
     <td>Full HD 1080 x 1920</td>
     <td>40.32 PPI</td>
     <td>0.63 mm</td>
+    <td>680.4 x 1209.6 mm</td>
     <td align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/ZoneA1Multitaction.PNG?raw=true" alt="ZoneA1Multitaction"></td>
   </tr>
   <tr>
@@ -74,6 +77,7 @@ The Wall consists of two sides, referred to as Zone A and Zone B. <br /><br />
     <td>Full HD 3240 x 1920</td>
     <td>40.32 PPI</td>
     <td>0.63 mm</td>
+    <td>2041.2 x 1209.6 mm</td>
     <td align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/ZoneA3Multitactions.PNG?raw=true" alt="ZoneA3Multitaction"></td>
   </tr>
 </table>
