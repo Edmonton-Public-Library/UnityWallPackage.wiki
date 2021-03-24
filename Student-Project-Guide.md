@@ -34,3 +34,5 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 
 ## Tips
 > Be flexible with your scene setup. Running the app on your computer is way different running it on the wall, so you may need to adjust things after you've tried it out in person. For instance, since it is such a large space, the player may have to take a few steps to get from one side of the view to the other. So if the UI has buttons on opposite ends, the player probably cannot interact with them both at the same time. Also children cannot reach as far up, so if the game mechanics rely on touching the top of the screen, it will not be accessible for all user.
+
+The wall is not connected to the internet, so make sure your app does not rely on it.
