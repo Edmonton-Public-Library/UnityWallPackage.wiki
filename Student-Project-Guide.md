@@ -23,12 +23,17 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 
 <br />
 
-## Unity Game View
+## Unity Setup
+### Unity Game View
 > Within the Unity Editor, setup a custom aspect ratio to view your game. Then your workspace will match the wall. The viewport will span 3 Multitaction touch screens, each of these screens has a resolution of 1080x1920. **The total game viewport should be set to 3240x1920.**
 >
 > 1. Click the aspect ratio dropdown in the game view (by default it might say "Free Aspect"), then click to plus sign to add a new viewport. <br /><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/AspectRatioDropDown.png?raw=true" alt="alt text" height=150>
 > 2. Label the new viewport **"3 Panels"**, set the type to **Fixed Resolution**, set the width to **3240** and height to **1920**. <br /><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/3PanelsSettings.PNG?raw=true" alt="alt text" height=150>
 
+### Package Tools
+You will need to modify your scene to include the tools from the wall package.
+* Add the TouchManager prefab to the scene. It is located in the Project folder, Assets/Prefabs/TouchManager.
+* Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/Wall/Scripts/PositionWindow.cs.
 
 <br />
 
