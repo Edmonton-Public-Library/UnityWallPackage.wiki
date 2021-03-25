@@ -32,6 +32,11 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 
 <br />
 
+## Create a Video
+> We would like you to create a short 10-30 second video of your game. This will be played on the large upper planar screen. There will be a loop that cycles through all of the student game videos. The [Xbox Game Bar](https://www.microsoft.com/en-us/p/xbox-game-bar/9nzkpstsnw4p?activetab=pivot:overviewtab) is a free resource that can recording your screen.
+
+<br />
+
 ## Tips
 > Be flexible with your scene setup. Running the app on your computer is way different running it on the wall, so you may need to adjust things after you've tried it out in person. For instance, since it is such a large space, the player may have to take a few steps to get from one side of the view to the other. So if the UI has buttons on opposite ends, the player probably cannot interact with them both at the same time. Also children cannot reach as far up, so if the game mechanics rely on touching the top of the screen, it will not be accessible for all user.
 
