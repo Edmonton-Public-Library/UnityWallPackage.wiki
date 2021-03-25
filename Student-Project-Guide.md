@@ -24,7 +24,7 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 <br />
 
 ## Unity Setup
-### Unity Game View
+> ### Unity Game View
 > Within the Unity Editor, setup a custom aspect ratio to view your game. Then your workspace will match the wall. The viewport will span 3 Multitaction touch screens, each of these screens has a resolution of 1080x1920. **The total game viewport should be set to 3240x1920.**
 >
 > 1. Click the aspect ratio dropdown in the game view (by default it might say "Free Aspect"), then click to plus sign to add a new viewport. <br /><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/AspectRatioDropDown.png?raw=true" alt="alt text" height=150>
