@@ -1,7 +1,7 @@
 Coming Soon!
 
-# Camera Arguments
+## Camera Arguments
 Todo
 
-# Audio Arguments
+## Audio Arguments
 Todo
