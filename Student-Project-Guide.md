@@ -33,7 +33,7 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 <br />
 
 ## Create a Video
-> We would like you to create a short 10-30 second video of your game. This will be played on the large upper planar screen. There will be a loop that cycles through all of the student game videos. The [Xbox Game Bar](https://www.microsoft.com/en-us/p/xbox-game-bar/9nzkpstsnw4p?activetab=pivot:overviewtab) is a free resource that can recording your screen.
+> We would like you to create a short 10-30 second video of your game. This will be played on the large upper planar screen. There will be a loop that cycles through all of the student game videos. The [Xbox Game Bar](https://www.microsoft.com/en-us/p/xbox-game-bar/9nzkpstsnw4p?activetab=pivot:overviewtab) is a free resource that can record your screen while you play your game.
 
 <br />
 
