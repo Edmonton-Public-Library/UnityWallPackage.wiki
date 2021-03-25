@@ -25,7 +25,7 @@ The values set in the inspector will only affect the camera in the editor. In or
 <tr>
   <td><b>Draw Zone</b></td>
   <td><i>Boolean</i></td>
-  <td>Determines whether to draw a wireframe of the selected zone and display over the game view. The wireframe is only drawn in the editor, and will never be drawn at runtime.
+  <td>Determines whether to draw a wireframe of the selected zone/display over the game view. The wireframe is only drawn in the editor, and will never be drawn at runtime.
 </tr>
 <tr>
   <td><b>Draw Material</b></td>
@@ -34,9 +34,13 @@ The values set in the inspector will only affect the camera in the editor. In or
 </tr>
 </table>
 
+In the images below, the integers represent the associated **display** viewport values.
 
+<img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.PNG?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.PNG?raw=true" alt="alt text" height=187>
 
-The CameraMatrix.cs script will chop the camera into the selected viewport at runtime.
-The user can select which display they would like to view. When the application is run, it will crop the camera matrix to only show the selected view port. 
+### Example
+
+The user selects the camera object in the scene to modify it in the inspector. On the Camera Matrix component, they selects Zone A, and sets the display value to 4. This represents the 4th viewport, which is the 2nd set of MultiTactions.
+<br />When the game is run, the camera is cropped, and the game view only shows the selected display.
 
 <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_DrawMT2.PNG?raw=true" alt="alt text" width=400> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_RunMT2.PNG?raw=true" alt="alt text" width=400>
