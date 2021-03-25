@@ -1,6 +1,7 @@
+The wall is run by several computers, each one runs a separate instance of the game. Every instance of the game will only show a cropped viewport of the whole scene. It is recommended to familiarize yourself with the <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications">wall specs</a> documentation prior to reading this page.
+
 <p align="center"><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_DrawFullScreen.PNG?raw=true" alt="alt text" width="50%"></p>
 
-The wall is run by several computers, each one runs a separate instance of the game. Every instance of the game will only show a cropped viewport of the whole scene. It is recommended to familiarize yourself with the <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications">wall specs</a> documentation prior to reading this page.
 
 ## CameraMatrix.cs
 The Camera Matrix script is a helpful tool that will crop the camera according to the selected zone and screen. It must be attached to the main camera in the scene. 
