@@ -15,6 +15,3 @@
   * [Testing](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing)
     * [Bat Files](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#bat-files)
     * [Command Line Arguments](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#command-line-arguments)
-      * [Networking](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#networking-arguments)
-      * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#camera-arguments)
-      * [Audio](https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#audio-arguments)
