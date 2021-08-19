@@ -33,7 +33,7 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 > ### Package Tools
 > You will need to modify your scene to include the tools from the wall package.
 > * Add the TouchManager prefab to the scene. It is located in the Project folder, Assets/Prefabs/TouchManager.
-> * Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/Wall/Scripts/PositionWindow.cs.
+> * Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/Scripts/PositionWindow.cs.
 > * Add a StandardLayer component to your main camera in the scene.
 
 <br />
