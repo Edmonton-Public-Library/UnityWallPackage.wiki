@@ -9,7 +9,7 @@
     * [Zones](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#the-zones)
     * [Screen Resolution](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#screen-resolution)
     * [Virtual Machines](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#multiple-virtual-machines)
-  * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports)
+<!--  * [Camera](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports)
   * [Networking](https://github.com/EPLibrary/UnityWallPackage/wiki/Networking)
   * [Audio](https://github.com/EPLibrary/UnityWallPackage/wiki/Audio)
   * [Build Settings](https://github.com/EPLibrary/UnityWallPackage/wiki/Build-Settings)
