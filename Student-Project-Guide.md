@@ -8,7 +8,7 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 > 1. Open a new or existing Unity project.
 > 
 > 2. Import TUIO touchscript:
-> - Download the **TouchScript.unitypackage** from https://github.com/TouchScript/TouchScript/releases/tag/9.0
+> - Download the **TouchScript.unitypackage** from https://github.com/TouchScript/TouchScript/releases/tag/9.0 (you may need to scroll down the page quite a bit to find the .unitypackage.)
 > - Within unity, navigate to **Assets > Import Package > Custom Package**
 > - Select the **TouchScript.unitypackage** from your downloads folder, then import all.
 > - Allow Unity to update the package.
