@@ -1,0 +1,1 @@
+This Unity package is for developing applications on the digital touch wall at the Stanley Milner Library.
