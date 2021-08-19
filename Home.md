@@ -1,1 +1,3 @@
 This Unity package is for developing applications on the digital touch wall at the Stanley Milner Library.
+
+For students working on the wall, please refer to the [Student Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide). For developers building applications independently, we are currently creating a [General User Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/User-Guide), but at the moment this package is not complete.
