@@ -35,6 +35,12 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 > * Add the TouchManager prefab to the scene. It is located in the Project folder, Assets/Prefabs/TouchManager.
 > * Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/Scripts/PositionWindow.cs.
 > * Add a StandardLayer component to your main camera in the scene.
+>
+> ### Touch
+>
+> You will be required to use the [Touch Package](https://github.com/TouchScript/TouchScript/wiki) referenced in the installation. There are several examples of touch gestures included in the touch package. 
+>
+> The MultiTaction touch screens use TUIO input sources. This means that the native [Unity inputs](https://docs.unity3d.com/ScriptReference/Input.html) for touch do **NOT** work. Do not use this interface in your application. It is designed for smaller touch screens like phones or monitors. 
 
 <br />
 
