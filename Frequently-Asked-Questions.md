@@ -9,6 +9,10 @@
 > * These are both oddball aspect ratios unlikely to be found in the wild! 
 > * Images that don’t match upper those aspect ratios will have letter or pillar boxing. You can see an example of this in the Van Gogh image below – Starry Night is 4:3 and has some pillar-boxing on the edges.
 > * For the least amount of work (no bespoke cropping!), 4k images with common aspect ratios such as 3:2 (1.5:1) or 4:3 (1.33:1) fit with minimal letter/pillar boxing.
+>
+> #### One image cross the full wall:
+> * [Download this photoshop template](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/2021-08Wall_TransitionTemplateLayers.psd) for images that span the full wall. 
+> * The resolution is different on the MultiTactions and the Upper screen, you can completely ignore that! We use magic in Unity to crop the image to span perfectly across the whole wall. Just make sure to use the provided resolution in the template.
 > 
 > #### General image requirements:
 > * Images should be PNGs – no JPEGs or RAW files please!
