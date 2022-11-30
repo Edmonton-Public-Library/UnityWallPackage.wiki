@@ -5,7 +5,7 @@
 > #### Upper screens:
 > * Minimum resolution for both A and B is in the 4K zone (3840x2160)
 > * Zone B’s aspect ratio is 1.78 (2560x1440)
-> * Zone A’s aspect ratio is 1.37 (3200x2340)
+> * Zone A's upper section is made up of two separate screens. Each one one has aspect ratio of 1.37 (3200x2340)
 > * These are both oddball aspect ratios unlikely to be found in the wild! 
 > * Images that don’t match upper those aspect ratios will have letter or pillar boxing. You can see an example of this in the Van Gogh image below – Starry Night is 4:3 and has some pillar-boxing on the edges.
 > * For the least amount of work (no bespoke cropping!), 4k images with common aspect ratios such as 3:2 (1.5:1) or 4:3 (1.33:1) fit with minimal letter/pillar boxing.
