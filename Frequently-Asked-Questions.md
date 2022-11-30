@@ -12,7 +12,7 @@
 >
 > #### One image cross the full wall:
 > * [Download this photoshop template](https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/2021-08Wall_TransitionTemplateLayers.psd) for images that span the full wall. 
-> * The resolution is different on the MultiTactions and the Upper screen, you can completely ignore that! We use magic in Unity to crop the image to span perfectly across the whole wall. Just make sure to use the provided resolution in the template.
+> * The resolution is different on the MultiTactions and the Upper screen, you can completely ignore that! We use magic in Unity to crop the image to span perfectly across the whole wall. Just provide one single image and make sure to use the resolution in the template.
 > 
 > #### General image requirements:
 > * Images should be PNGs – no JPEGs or RAW files please!
