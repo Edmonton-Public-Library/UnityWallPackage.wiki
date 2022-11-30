@@ -14,6 +14,9 @@
 > * Images should be PNGs – no JPEGs or RAW files please!
 > * No hard-coded borders or letter/pillar boxing
 
+<p align="center"><img src="https://github.com/EPLibrary/UnityWallPackage/blob/main/Documentation/Images/Zone A Gallery App - Van Gogh.jpg?raw=true" alt="alt text" width="400"></p>
+
+
 <br />
 
 ## What is the recommended video resolution?
@@ -23,22 +26,6 @@
 > #### Bottom interactive screens: 
 > * If the video will be displayed across 3 MultiTactions, then the recommended resolution is 4K. 
 > * If the video will only span one MultiTaction, then the recommended resolution is 1080px HD.
-
-<br />
-
-## What is the recommended resolution for UI Graphics?
->
-> The best process we’ve found is to create the assets true to size, and then export them at double the resolution, then scale it down by a half in Unity. It seems counterintuitive, but after testing a lot of sizes this method seems to have the sharpest result.
->
-> For example, let’s say you want to create a button that is 10 cm wide by 5 cm tall.
-> 1. Convert the measurement to pixels. The screen is 1080px by 1920px and is physically 68.04cm by 120.96cm. <br /><br />Pixel width = Physical width * 1080px /  68.04cm <br />Pixel height = Physical height * 1920px / 120.96cm <br /><br />The relative pixel size of the button will be 158px by 79px. Create the button with these dimensions (using photoshop/illustrator/your favorite graphical editor).
->
-> 2. Export the button out of the editor at 2x the size. In this case it will be 316px by 158px.
->
-> 3. If you are providing graphics for us to use, then you are finished. Our dev team will continue from here and build out the application!
->
-> 4. If you are building the application yourself, then you will want to import the sprite into unity, then scale it to half the size.
-
 
 <br />
 
