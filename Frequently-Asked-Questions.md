@@ -22,7 +22,7 @@
 > 
 > #### Bottom interactive screens: 
 > * If the video will be displayed across 3 MultiTactions, then the recommended resolution is 4K. 
-> * If the video will only span one MultiTaction, then the recommended resolution is 1080px.
+> * If the video will only span one MultiTaction, then the recommended resolution is 1080px HD.
 
 <br />
 
