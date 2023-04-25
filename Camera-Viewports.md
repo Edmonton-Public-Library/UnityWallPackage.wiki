@@ -3,8 +3,14 @@ The wall is run by several computers, each one runs a separate instance of the g
 <p align="center"><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_DrawFullScreen.PNG?raw=true" alt="alt text" width="50%"></p>
 
 
-## CameraMatrix.cs
-The Camera Matrix script is a helpful tool that will crop the camera according to the selected zone and screen. It must be attached to the main camera in the scene. 
+## Chop.cs
+The Chop script is a helpful tool that will crop the camera according to the selected zone and screen. It must be attached to the main camera in the scene. 
+
+## Setup
+
+Note, if you are using the EPLCamera prefab as your main camera, you will not need to follow these steps.
+> * Add the Chop.cs script to your main camera in the scene. The script is located at Assets/Scripts/Tools/Chop.cs.
+> * Add a child component to you Camera with the  
 
 ### Parameters
 The values set in the inspector will only affect the camera in the editor. In order to apply the values to a built executable, the game must be started from a <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#bat-files">bat files</a> that sets the proper <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#camera-arguments">camera arguments</a>. 
