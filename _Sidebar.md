@@ -7,7 +7,9 @@
 * [Development Tips](https://github.com/EPLibrary/UnityWallPackage/wiki/Student-Project-Guide#tips)
 
 [**General User Guide**](https://github.com/EPLibrary/UnityWallPackage/wiki/User-Guide)
+<!--
 * [Advanced Developer Installation](https://github.com/EPLibrary/UnityWallPackage/wiki/Advanced-Developer-Guide)
+-->
 * [Wall Specs](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications)
   * [Zones](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#the-zones)
   * [Screen Resolution](https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#screen-resolution)
