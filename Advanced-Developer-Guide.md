@@ -38,15 +38,15 @@ This is a guide for developers creating new applications for the Wall. Your appl
 > * Add a StandardLayer component to your main camera in the scene.
 > * Add the Chop.cs script to your main camera in the scene. The script is located at Assets/Scripts/Tools/Chop.cs.
 >
+> ### Camera
+>
+> If your application is going to span across the full zone, then you'll need to use the Chop script to split the camera matrix. Refer to the [Camera Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports) for more details.
+>
 > ### Touch
 >
 > You will be required to use the [Touch Package](https://github.com/TouchScript/TouchScript/wiki) referenced in the installation. There are several examples of touch gestures included in the touch package. 
 >
 > The MultiTaction touch screens use TUIO input sources. This means that the native [Unity inputs](https://docs.unity3d.com/ScriptReference/Input.html) for touch do **NOT** work. Do not use this interface in your application. It is designed for smaller touch screens like phones or monitors. 
->
-> ### Camera
->
-> If your application is going to span across the full zone, then you'll need to use the Chop script to split the camera matrix. Refer to the [Camera Guide](https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports) for more details.
 
 <br />
 
