@@ -11,77 +11,76 @@ The Chop script is a helpful tool that will crop the camera according to the sel
 > * Add the Chop.cs script to your main camera in the scene. The script is located at Assets/Scripts/Tools/Chop.cs.
 > * Make sure your camera is tagged as the MainCamera.
 
-### Parameters
-The values set in the inspector will only affect the camera in the editor. In order to apply the values to a built executable, the game must be started with the proper <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports#command-line-arguments">command line arguments</a>. 
+## Parameters
+> The values set in the inspector will only affect the camera in the editor. In order to apply the values to a built executable, the game must be started with the proper <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports#command-line-arguments">command line arguments</a>. 
+>
+> <table>
+> <tr>
+>   <td><b>Draw Zone</b></td>
+>   <td><i>Boolean</i></td>
+>   <td>Determines whether to draw a wireframe of the selected zone/display over the game view. The wireframe is only drawn in the editor, and will never be drawn at runtime.
+> </tr>
+> <tr>
+>   <td><b>Editor Camera</b></td>
+>   <td><i>Camera Enum</i></td>
+>   <td>The selected viewport. At runtime, the camera will be cropped to display only this viewport.</td>
+> </tr>
+> </table>
+>
+> The images below show the screens associated with the **Camera Enum** viewport values.
+> 
+> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.png?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.png?raw=true" alt="alt text" height=187>
+>
 
-<table>
-<tr>
-  <td><b>Draw Zone</b></td>
-  <td><i>Boolean</i></td>
-  <td>Determines whether to draw a wireframe of the selected zone/display over the game view. The wireframe is only drawn in the editor, and will never be drawn at runtime.
-</tr>
-<tr>
-  <td><b>Editor Camera</b></td>
-  <td><i>Camera Enum</i></td>
-  <td>The selected viewport. At runtime, the camera will be cropped to display only this viewport.</td>
-</tr>
-</table>
+## Command Line Argument
 
-The images below show the screens associated with the **Camera Enum** viewport values.
-
-<img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.png?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.png?raw=true" alt="alt text" height=187>
-
-### Command Line Arguments
-
-**Parameter:**
-
--camera
-
-**Options:**
-
-ZoneA_Full<br /> 
-ZoneA_LED_0<br />
-ZoneA_LED_1<br />
-ZoneA_0_2<br />
-ZoneA_3_5<br />
-ZoneA_6_8<br />
-ZoneA_9_11<br />
-ZoneA_12_14<br />
-ZoneA_15_17<br />
-ZoneA_0<br />
-ZoneA_1<br />
-ZoneA_2<br />
-ZoneA_3<br />
-ZoneA_4<br />
-ZoneA_5<br />
-ZoneA_6<br />
-ZoneA_7<br />
-ZoneA_8<br />
-ZoneA_9<br />
-ZoneA_10<br />
-ZoneA_11<br />
-ZoneA_12<br />
-ZoneA_13<br />
-ZoneA_14<br />
-ZoneA_15<br />
-ZoneA_16<br />
-ZoneA_17<br />
-ZoneB_Full<br />
-ZoneB_LED<br />
-ZoneB_0_2<br />
-ZoneB_3_5<br />
-ZoneB_4_6<br />
-ZoneB_0<br />
-ZoneB_1<br />
-ZoneB_2<br />
-ZoneB_3<br />
-ZoneB_4<br />
-ZoneB_5<br />
-ZoneB_6
-
-Example command 
-
-        Start "Space" Space.exe -camera ZoneA_6_8
+> _-camera_<br />
+> <table>
+> <tr>
+>   <td><i>ZoneA_Full<br /> 
+> ZoneA_LED_0<br />
+> ZoneA_LED_1<br />
+> ZoneA_0_2<br />
+> ZoneA_3_5<br />
+> ZoneA_6_8<br />
+> ZoneA_9_11<br />
+> ZoneA_12_14<br />
+> ZoneA_15_17<br />
+> ZoneA_0<br />
+> ZoneA_1<br />
+> ZoneA_2<br />
+> ZoneA_3<br />
+> ZoneA_4<br />
+> ZoneA_5<br />
+> ZoneA_6<br />
+> ZoneA_7<br />
+> ZoneA_8<br />
+> ZoneA_9<br />
+> ZoneA_10<br />
+> ZoneA_11<br />
+> ZoneA_12<br />
+> ZoneA_13<br />
+> ZoneA_14<br />
+> ZoneA_15<br />
+> ZoneA_16<br />
+> ZoneA_17<br />
+> ZoneB_Full<br />
+> ZoneB_LED<br />
+> ZoneB_0_2<br />
+> ZoneB_3_5<br />
+> ZoneB_4_6<br />
+> ZoneB_0<br />
+> ZoneB_1<br />
+> ZoneB_2<br />
+> ZoneB_3<br />
+> ZoneB_4<br />
+> ZoneB_5<br />
+> ZoneB_6</i></td>
+> </tr>
+> </table>
+> Example command:
+>
+>         Start "Space" Space.exe -camera ZoneA_6_8
 
 ### Example
 
