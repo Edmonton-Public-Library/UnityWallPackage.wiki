@@ -29,9 +29,9 @@ The values set in the inspector will only affect the camera in the editor. In or
 </tr>
 </table>
 
-In the images below, the integers represent the associated **Camera Enum** viewport values.
+The images below show the screens associated with the **Camera Enum** viewport values.
 
-<img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.PNG?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.PNG?raw=true" alt="alt text" height=187>
+<img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.png?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.png?raw=true" alt="alt text" height=187>
 
 ### Example
 
