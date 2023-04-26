@@ -12,9 +12,7 @@ The Chop script is a helpful tool that will crop the camera according to the sel
 > * Make sure your camera is tagged as the MainCamera.
 
 ### Parameters
-The values set in the inspector will only affect the camera in the editor. In order to apply the values to a built executable, the game must be started from a <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#bat-files">bat files</a> that sets the proper <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Testing#camera-arguments">camera arguments</a>. 
-
-
+The values set in the inspector will only affect the camera in the editor. In order to apply the values to a built executable, the game must be started with the proper <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Camera-Viewports#command-line-arguments">command line arguments</a>. 
 
 <table>
 <tr>
@@ -32,6 +30,8 @@ The values set in the inspector will only affect the camera in the editor. In or
 The images below show the screens associated with the **Camera Enum** viewport values.
 
 <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.png?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.png?raw=true" alt="alt text" height=187>
+
+### Command Line Arguments
 
 ### Example
 
