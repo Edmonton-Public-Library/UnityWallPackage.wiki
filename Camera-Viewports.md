@@ -4,7 +4,7 @@ The wall is run by several computers, each one runs a separate instance of the g
 
 
 ## Chop.cs
-The Chop script is a helpful tool that will crop the camera according to the selected zone and screen. The camera modifications only happen at runtime.
+> The Chop script is a helpful tool that will crop the camera according to the selected zone and screen. The camera modifications only happen at runtime.
 
 ## Setup
 
@@ -84,7 +84,7 @@ The Chop script is a helpful tool that will crop the camera according to the sel
 
 ### Example
 
-The user selects the camera object in the scene to modify it in the inspector. On the Camera Matrix component, they selects Zone A, and sets the display value to 4. This represents the 4th viewport, which is the 2nd set of MultiTactions.
-<br />When the game is run, the camera is cropped, and the game view only shows the selected display.
-
-<img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_DrawMT2.PNG?raw=true" alt="alt text" width=400> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneA_RunMT2.PNG?raw=true" alt="alt text" width=400>
+> In the image below, the user has selected the Camera Enum ZoneB_3_5 viewport. This represents the MultiTaction screens 3 to 5 on Zone B. The wireframe that is drawn in the scene tab shows all of Zone B, with the selected viewport highlighted in blue. When the game is in Play mode, the camera will automatically be cropped to show the selected viewport. Note, in the games tab you'll want to select the correct aspect ratio to match the viewport, or else things will look skewed.
+>
+> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ChopExampleInspector.png?raw=true" alt="alt text" width=400><br />
+> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ChopExampleScene.png?raw=true" alt="alt text" width=400><img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ChopExampleGame.png?raw=true" alt="alt text" width=400>
