@@ -27,7 +27,7 @@ The Chop script is a helpful tool that will crop the camera according to the sel
 > </tr>
 > </table>
 >
-> The images below show the screens associated with the **Camera Enum** viewport values.
+> The images below show the screens associated with the **Camera Enum** viewport values. Note some Camera Enums may represent a range of screens (Example _ZoneA\_0\_2_ will be the first 3 MultiTactions on Zone A.)
 > 
 > <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneAViewPorts.png?raw=true" alt="alt text" height=268> <img src="https://github.com/haleyrequa/UnityWallPackage/blob/main/Documentation/Images/ZoneBViewPorts.png?raw=true" alt="alt text" height=187>
 >
