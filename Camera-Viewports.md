@@ -33,6 +33,56 @@ The images below show the screens associated with the **Camera Enum** viewport v
 
 ### Command Line Arguments
 
+**Parameter:**
+
+-camera
+
+**Options:**
+
+ZoneA_Full<br /> 
+ZoneA_LED_0<br />
+ZoneA_LED_1<br />
+ZoneA_0_2<br />
+ZoneA_3_5<br />
+ZoneA_6_8<br />
+ZoneA_9_11<br />
+ZoneA_12_14<br />
+ZoneA_15_17<br />
+ZoneA_0<br />
+ZoneA_1<br />
+ZoneA_2<br />
+ZoneA_3<br />
+ZoneA_4<br />
+ZoneA_5<br />
+ZoneA_6<br />
+ZoneA_7<br />
+ZoneA_8<br />
+ZoneA_9<br />
+ZoneA_10<br />
+ZoneA_11<br />
+ZoneA_12<br />
+ZoneA_13<br />
+ZoneA_14<br />
+ZoneA_15<br />
+ZoneA_16<br />
+ZoneA_17<br />
+ZoneB_Full<br />
+ZoneB_LED<br />
+ZoneB_0_2<br />
+ZoneB_3_5<br />
+ZoneB_4_6<br />
+ZoneB_0<br />
+ZoneB_1<br />
+ZoneB_2<br />
+ZoneB_3<br />
+ZoneB_4<br />
+ZoneB_5<br />
+ZoneB_6
+
+Example command 
+
+        Start "Space" Space.exe -camera ZoneA_6_8
+
 ### Example
 
 The user selects the camera object in the scene to modify it in the inspector. On the Camera Matrix component, they selects Zone A, and sets the display value to 4. This represents the 4th viewport, which is the 2nd set of MultiTactions.
