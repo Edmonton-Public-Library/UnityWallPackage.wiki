@@ -25,12 +25,7 @@ The values set in the inspector will only affect the camera in the editor. In or
 <tr>
   <td><b>Editor Camera</b></td>
   <td><i>Camera Enum</i></td>
-  <td>The selected viewport. At runtime, the camera will be cropped to display only this viewport. 0 represents a full screen. 1 represents the first Planar in the zone, as the values increment they will cycle through each Planar, then each set of Multitactions from left to right.</td>
-</tr>
-<tr>
-  <td><b>Panel</b></td>
-  <td><i>Camera Enum</i></td>
-  <td>Specifies which <a href="https://github.com/EPLibrary/UnityWallPackage/wiki/Wall-Specifications#the-zones">zone</a> the viewport should represent.</td>
+  <td>The selected viewport. At runtime, the camera will be cropped to display only this viewport.</td>
 </tr>
 </table>
 
