@@ -8,14 +8,13 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 > 1. Open a new or existing Unity project.
 > 
 > 2. Import TUIO touchscript:
-> - Download the **TouchScript.unitypackage** from https://github.com/TouchScript/TouchScript/releases/tag/9.0.
+> - Download the **UnityTouchScript.unitypackage** from https://github.com/Edmonton-Public-Library/UnityWallPackage/releases/tag/UnityTouch_1.0
 > - Within unity, navigate to **Assets > Import Package > Custom Package**
 > - Select the **TouchScript.unitypackage** from your downloads folder, then import all.
 > - Allow Unity to update the package.
 > - The **TouchScripts Settings** window should appear. Check the **Enable TUIO** box. Then you can close the settings window.
 >
 > 3. Import the student wall package into your project:
-> - Important: This package must be installed last, other packages will be partially overwritten.
 > - Download the latest **StudentWall.unitypackage** from https://github.com/EPLibrary/UnityWallPackage/releases/tag/Student_1.0
 > - Within unity, navigate to **Assets > Import Package > Custom Package**
 > - Select the **StudentWall.unitypackage** from your downloads folder, then import all.
@@ -32,8 +31,8 @@ This is a guide for post secondary students working on the Wall. Your applicatio
 >
 > ### Package Tools
 > You will need to modify your scene to include the tools from the wall package.
-> * Add the TouchManager prefab to the scene. It is located in the Project folder, Assets/Prefabs/TouchManager. Make sure this is the prefab from the EPL package, not the one from the TUIO touchscript package (you should see a Remapper script on the prefab).
-> * Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/Scripts/PositionWindow.cs.
+> * Add the EPLTouchManager prefab to the scene. It is located in the Project folder, Assets/TouchScript/Prefabs/EPLTouchManager.prefab.
+> * Add the PositionWindow.cs script as a component on your main camera in the scene. The script is located at Assets/EPLWallPackage/Scripts/Tools/PositionWindow.cs.
 > * Add a StandardLayer component to your main camera in the scene.
 >
 > ### Touch
